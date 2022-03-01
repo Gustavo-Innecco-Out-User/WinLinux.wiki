@@ -2,4 +2,4 @@
 How to download
 
 
-in terminal code is `unzip winlix.obbe.zip`
+in terminal code is `unzip Winlix.obbe.zip`
