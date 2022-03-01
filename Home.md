@@ -1,3 +1,5 @@
 # **Welcome to the WinLinux wiki!**
 How to download
-on terminal code `unzip winlix.obbe.zip`
+
+
+in terminal code is `unzip winlix.obbe.zip`
